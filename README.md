@@ -1,41 +1,24 @@
-### Hi, I'm Rivesan 👋
+Hi, I'm Rivesan.
 
-I fix and secure web apps, especially the ones built fast with AI tools.
-Small, well-scoped jobs, a fixed quote up front, and clear explanations of what was wrong.
+I fix web apps that were built fast and now have problems: payments that don't unlock access, a Supabase database anyone can read, an API key sitting in the frontend, a deploy that broke overnight. Mostly Stripe, Supabase, Next.js and Node, deployed on Vercel, Netlify or a VPS.
 
-**What I work on**
+I take small jobs with a clear scope. You tell me what's wrong, I send you a fixed price, and most fixes are done within 48 hours of the deposit (30%). If the same bug comes back within a week, I fix it for free.
 
-- 💳 **Payments**: Stripe checkout, webhooks, subscriptions that unlock (and revoke) access correctly
-- 🔐 **Security checks**: Supabase Row Level Security, exposed API keys, `.env` mistakes
-- 🗄️ **Databases & auth**: Supabase / Postgres schemas, policies, sign-in flows
-- 🐛 **Bugs**: broken builds, errors in production, things that "worked yesterday"
-- 🚀 **Deployment**: Vercel, Netlify, VPS
-- 🧩 **Small scripts and automations**
+The three repos pinned below are free tools I wrote for the problems I see most often:
 
-**How it works**
+- [stripe-webhook-audit](https://github.com/atlasworkingdev/stripe-webhook-audit) checks that paid access comes from a verified Stripe webhook and not from the success page.
+- [supabase-rls-audit](https://github.com/atlasworkingdev/supabase-rls-audit) finds tables that anyone with your anon key can read or modify.
+- [secret-leak-scan](https://github.com/atlasworkingdev/secret-leak-scan) looks for API keys leaked in your code, your `.env` files and your git history.
 
-1. You describe the problem (and share the repo if you can).
-2. I send a fixed-price quote.
-3. 30% deposit, then delivery within 48 hours for a typical fix.
-4. If the same bug comes back within 7 days, I fix it for free.
-
-**Open-source tools**
-
-Free command-line checks you can run on your own project:
-
-| Tool | What it finds |
-| --- | --- |
-| [stripe-webhook-audit](https://github.com/atlasworkingdev/stripe-webhook-audit) | Paid access granted from the success page instead of a verified webhook |
-| [supabase-rls-audit](https://github.com/atlasworkingdev/supabase-rls-audit) | Tables anyone can read or modify with your public anon key |
-| [secret-leak-scan](https://github.com/atlasworkingdev/secret-leak-scan) | API keys leaked in code, frontend bundles, `.env` files and git history |
-
-**Get a quote**: [rivesan.netlify.app](https://rivesan.netlify.app) · X: [@rivesandev](https://x.com/rivesandev)
+Run them on your project. If something comes up and you'd rather not deal with it yourself, ask for a quote at [rivesan.netlify.app](https://rivesan.netlify.app) or message me on X, [@rivesandev](https://x.com/rivesandev).
 
 <details>
-<summary>🇫🇷 En français</summary>
+<summary>En français</summary>
 
-Je répare et sécurise des applications web, surtout celles construites rapidement avec des outils d'IA : paiements Stripe, sécurité Supabase, clés exposées, bugs, mise en ligne.
-Devis à prix fixe, acompte de 30 %, livraison sous 48 h pour une correction classique, et correction gratuite si le même bug revient dans les 7 jours.
-Demande de devis : [rivesan.netlify.app](https://rivesan.netlify.app)
+Je répare les applis web construites vite qui posent problème : paiements qui ne débloquent pas l'accès, base Supabase lisible par tout le monde, clé d'API dans le frontend, mise en ligne cassée. Surtout Stripe, Supabase, Next.js et Node.
+
+Des petites missions bien définies : tu m'expliques le problème, je t'envoie un prix fixe, et la plupart des corrections sont faites sous 48 h après l'acompte (30 %). Si le même bug revient dans la semaine, je le corrige gratuitement.
+
+Devis sur [rivesan.netlify.app](https://rivesan.netlify.app) ou sur X, [@rivesandev](https://x.com/rivesandev).
 
 </details>
