@@ -2,9 +2,11 @@ Hi, I'm Rivesan.
 
 I fix web apps that were built fast and now have problems: payments that don't unlock access, a Supabase database anyone can read, an API key sitting in the frontend, a deploy that broke overnight. Mostly Stripe, Supabase, Next.js and Node, deployed on Vercel, Netlify or a VPS.
 
+I also build automations for small businesses with n8n and AI models: sorting an inbox, turning a form into a ready-to-sign document, answering customers from a FAQ.
+
 I take small jobs with a clear scope. You tell me what's wrong, I send you a fixed price, and most fixes are done within 48 hours of the deposit (30%). If the same bug comes back within a week, I fix it for free.
 
-The repos below are free command-line tools I wrote for the problems I see most often. No install, no dependencies, one `npx` command each.
+The repos below are free tools I wrote for the problems I see most often: command-line checks you run with one `npx` command, and n8n workflows you can import as they are.
 
 **Payments**
 
@@ -33,12 +35,18 @@ The repos below are free command-line tools I wrote for the problems I see most 
 - [broken-link-check](https://github.com/atlasworkingdev/broken-link-check): crawls your site for broken links and missing files.
 - [uptime-ssl-check](https://github.com/atlasworkingdev/uptime-ssl-check): is the site up, fast, and is the SSL certificate about to expire.
 
+**Automation and AI**
+
+- [n8n-email-triage](https://github.com/atlasworkingdev/n8n-email-triage): sorts new emails with AI, drafts replies to quote requests, alerts on urgent support.
+- [n8n-intake-to-document](https://github.com/atlasworkingdev/n8n-intake-to-document): one client form in, a filled engagement letter in PDF out, emailed to you for review.
+- [site-faq-assistant](https://github.com/atlasworkingdev/site-faq-assistant): a website assistant that answers from your FAQ, with rate limits and a daily budget so it can't run up a bill.
+
 Run them on your project. If something comes up and you'd rather not deal with it yourself, ask for a quote at [rivesan.netlify.app](https://rivesan.netlify.app) or message me on X, [@rivesandev](https://x.com/rivesandev).
 
 <details>
 <summary>En français</summary>
 
-Je répare les applis web construites vite qui posent problème : paiements qui ne débloquent pas l'accès, base Supabase lisible par tout le monde, clé d'API dans le frontend, mise en ligne cassée. Surtout Stripe, Supabase, Next.js et Node.
+Je répare les applis web construites vite qui posent problème : paiements qui ne débloquent pas l'accès, base Supabase lisible par tout le monde, clé d'API dans le frontend, mise en ligne cassée. Surtout Stripe, Supabase, Next.js et Node. Je fais aussi des automatisations sur mesure avec n8n et l'IA : tri des mails, documents remplis à partir d'un formulaire, assistant qui répond depuis ta FAQ.
 
 Des petites missions bien définies : tu m'expliques le problème, je t'envoie un prix fixe, et la plupart des corrections sont faites sous 48 h après l'acompte (30 %). Si le même bug revient dans la semaine, je le corrige gratuitement.
 
