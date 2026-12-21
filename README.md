@@ -41,7 +41,7 @@ The repos below are free tools I wrote for the problems I see most often: comman
 - [n8n-intake-to-document](https://github.com/atlasworkingdev/n8n-intake-to-document): one client form in, a filled engagement letter in PDF out, emailed to you for review.
 - [site-faq-assistant](https://github.com/atlasworkingdev/site-faq-assistant): a website assistant that answers from your FAQ, with rate limits and a daily budget so it can't run up a bill.
 
-Run them on your project. If something comes up and you'd rather not deal with it yourself, ask for a quote at [rivesan.netlify.app](https://rivesan.netlify.app) or message me on X, [@rivesandev](https://x.com/rivesandev).
+Run them on your project. If something comes up and you'd rather not deal with it yourself, ask for a quote at [atlasworkingdev.github.io](https://atlasworkingdev.github.io) or message me on X, [@rivesandev](https://x.com/rivesandev).
 
 <details>
 <summary>En français</summary>
@@ -50,6 +50,6 @@ Je répare les applis web construites vite qui posent problème : paiements qui 
 
 Des petites missions bien définies : tu m'expliques le problème, je t'envoie un prix fixe, et la plupart des corrections sont faites sous 48 h après l'acompte (30 %). Si le même bug revient dans la semaine, je le corrige gratuitement.
 
-Les outils ci-dessus sont gratuits et en anglais. Devis sur [rivesan.netlify.app](https://rivesan.netlify.app) ou sur X, [@rivesandev](https://x.com/rivesandev).
+Les outils ci-dessus sont gratuits et en anglais. Devis sur [atlasworkingdev.github.io](https://atlasworkingdev.github.io) ou sur X, [@rivesandev](https://x.com/rivesandev).
 
 </details>
